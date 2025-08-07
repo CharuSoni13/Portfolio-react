@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "framer-motion": "^12.23.12",
+    "remixicon": "^4.6.0"
+  }
+}
